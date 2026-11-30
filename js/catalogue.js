@@ -2,7 +2,7 @@
 // Cards are colour-coded by access route (UU on request vs external provider).
 
 import { ACCESS_TYPES, accessBadge, accessButton, accessDot } from "./access.js";
-import { datasetUrl, mapUrl, sortRegions, thumbnailUrl } from "./data.js";
+import { datasetUrl, mapUrl, sortCategories, sortRegions, thumbnailUrl } from "./data.js";
 import { debounce, h } from "./util.js";
 
 const FILTERS = [
@@ -15,7 +15,7 @@ const FILTERS = [
     order: ["request", "external"],
   },
   { key: "region", label: "Region", value: (d) => d.region, sort: sortRegions },
-  { key: "category", label: "Category", value: (d) => d.category },
+  { key: "category", label: "Category", value: (d) => d.category, sort: sortCategories },
   {
     key: "time",
     label: "Time step",

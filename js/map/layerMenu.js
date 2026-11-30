@@ -11,7 +11,7 @@
 
 import { accessDot } from "../access.js";
 import { MAP_HIDDEN_THEMES } from "../config.js";
-import { groupBy, sortRegions } from "../data.js";
+import { groupBy, sortCategories, sortRegions } from "../data.js";
 import { ICONS, h, icon, prettyLabel } from "../util.js";
 
 /**
@@ -46,7 +46,9 @@ export function createLayerMenu(container, regionSwitch, surfaces, { onSelect, o
       { class: "menu__region", dataset: { region } },
       h("h3", { class: "menu__region-title" }, region),
     );
-    for (const [category, catSurfaces] of groupBy(byRegion.get(region), (s) => s.categoryKey)) {
+    const byCategory = groupBy(byRegion.get(region), (s) => s.categoryKey);
+    for (const category of sortCategories(byCategory.keys())) {
+      const catSurfaces = byCategory.get(category);
       const body = h("div", { class: "menu__category-body" });
       for (const [theme, themeSurfaces] of groupBy(catSurfaces, (s) => s.themeKey)) {
         const list = h("ul", { class: "menu__items" });

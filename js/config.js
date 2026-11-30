@@ -14,6 +14,9 @@ export const THUMBNAIL_PATH = "catalogue_pages/images/thumbnails/";
 
 // Order of regions in menus and filters, smallest to largest (others follow alphabetically).
 export const REGION_ORDER = ["Netherlands", "Europe", "Global"];
+// Order of categories in every region tab of the map menu and in the catalogue filter
+// (categories not listed here follow alphabetically).
+export const CATEGORY_ORDER = ["Built", "Physico-Chemical", "Food"];
 // Themes to leave out of the map layer menu entirely (they stay in the catalogue).
 // Empty: every dataset is listed; those without a map layer are shown but can't be selected.
 export const MAP_HIDDEN_THEMES = [];
