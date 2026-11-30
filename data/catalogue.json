@@ -3567,7 +3567,7 @@
     ],
     [
      "Extent",
-     "Austria, Belgium, Czechia, Denmark, Germnay, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom"
+     "Austria, Belgium, Czechia, Denmark, Germany, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom"
     ],
     [
      "Unit",
@@ -3669,7 +3669,7 @@
     ],
     [
      "Extent",
-     "Austria, Belgium, Czechia, Denmark, Germnay, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom"
+     "Austria, Belgium, Czechia, Denmark, Germany, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom"
     ],
     [
      "Unit",
@@ -3771,7 +3771,7 @@
     ],
     [
      "Extent",
-     "Austria, Belgium, Czechia, Denmark, Germnay, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom"
+     "Austria, Belgium, Czechia, Denmark, Germany, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom"
     ],
     [
      "Unit",
@@ -3873,7 +3873,7 @@
     ],
     [
      "Extent",
-     "Austria, Belgium, Czechia, Denmark, Germnay, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom"
+     "Austria, Belgium, Czechia, Denmark, Germany, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom"
     ],
     [
      "Unit",
@@ -8193,7 +8193,7 @@
    "temporalResolution": "Monthly",
    "period": "2000 - 2019",
    "spatialResolution": "100x100m",
-   "extent": "Austria, Belgium, Czechia, Denmark, Germnay, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom",
+   "extent": "Austria, Belgium, Czechia, Denmark, Germany, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom",
    "summary": "",
    "thumbnail": "no2_monthly",
    "surfaces": [
@@ -8217,7 +8217,7 @@
    "temporalResolution": "Monthly",
    "period": "2000 - 2019",
    "spatialResolution": "100x100m",
-   "extent": "Austria, Belgium, Czechia, Denmark, Germnay, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom",
+   "extent": "Austria, Belgium, Czechia, Denmark, Germany, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom",
    "summary": "",
    "thumbnail": "pm10_monthly",
    "surfaces": [
@@ -8241,7 +8241,7 @@
    "temporalResolution": "Monthly",
    "period": "2006 - 2019",
    "spatialResolution": "100x100m",
-   "extent": "Austria, Belgium, Czechia, Denmark, Germnay, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom",
+   "extent": "Austria, Belgium, Czechia, Denmark, Germany, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom",
    "summary": "",
    "thumbnail": "pm25_monthly",
    "surfaces": [
@@ -8265,7 +8265,7 @@
    "temporalResolution": "Monthly",
    "period": "2000 - 2019",
    "spatialResolution": "100x100m",
-   "extent": "Austria, Belgium, Czechia, Denmark, Germnay, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom",
+   "extent": "Austria, Belgium, Czechia, Denmark, Germany, Italy, Liechtenstein, Netherlands, Norway, Poland, Spain, Sweden, Switzerland, United Kingdom",
    "summary": "",
    "thumbnail": "o3_monthly",
    "surfaces": [

@@ -1,6 +1,6 @@
 // Loading the generated catalogue (data/catalogue.json) and lookup helpers.
 
-import { DATA_URL, PAGES_PATH, REGION_ORDER, THUMBNAIL_PATH } from "./config.js";
+import { CATEGORY_ORDER, DATA_URL, PAGES_PATH, REGION_ORDER, THUMBNAIL_PATH } from "./config.js";
 
 export async function fetchJson(url) {
   const response = await fetch(url);
@@ -33,13 +33,17 @@ export function groupBy(items, keyFn) {
   return groups;
 }
 
-export function sortRegions(names) {
+/** Sort names by a fixed order; names not in it follow alphabetically. */
+function sortByOrder(names, order) {
   const rank = (name) => {
-    const i = REGION_ORDER.indexOf(name);
-    return i === -1 ? REGION_ORDER.length : i;
+    const i = order.indexOf(name);
+    return i === -1 ? order.length : i;
   };
   return [...names].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
 }
+
+export const sortRegions = (names) => sortByOrder(names, REGION_ORDER);
+export const sortCategories = (names) => sortByOrder(names, CATEGORY_ORDER);
 
 export function datasetUrl(page) {
   return `${PAGES_PATH}${encodeURIComponent(page)}.html`;
