@@ -9,7 +9,8 @@ Utrecht University datasets from `metadata.json`.
 
 ## Adding a source
 
-1. Write (or generate with a converter) `sources/<source-id>.json` in the format below.
+1. Write (or generate with a converter) `sources/<source-id>.json` in the format below. To add a single
+   dataset by hand, `python scripts/add_dataset.py external` asks for the fields and writes the entry for you.
 2. Run `python scripts/validate_metadata.py`, then fix any errors.
 3. Run `python scripts/build.py`. Each dataset gets a page `catalogue_pages/<id>.html`.
 4. Commit the source file together with the regenerated `data/catalogue.json` and `catalogue_pages/`.

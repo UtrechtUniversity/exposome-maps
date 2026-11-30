@@ -2,8 +2,8 @@
 
 Two kinds of source feed the catalogue:
 
-* metadata.json — Utrecht University (IRAS) datasets, edited by hand or exported
-  from the metadata spreadsheet. These are obtained through the UU request form.
+* metadata.json — Utrecht University (IRAS) datasets, edited by hand or with
+  scripts/add_dataset.py. These are obtained through the UU request form.
 * sources/*.json — external metadata sources in the format described by
   sources/source.schema.json (written by converters). These link to the provider.
 

@@ -4010,18 +4010,7 @@
      "8-1-2026"
     ]
    ],
-   "map": {
-    "layer": "NO2B25_MAV",
-    "style": "NO2",
-    "basemap": null,
-    "times": [
-     "2019-01",
-     "2019-06",
-     "2019-12"
-    ],
-    "url": null,
-    "legendUrl": null
-   }
+   "map": null
   },
   {
    "id": 81,
@@ -4112,18 +4101,7 @@
      "8-1-2026"
     ]
    ],
-   "map": {
-    "layer": "P10B25_MAV",
-    "style": "P10",
-    "basemap": null,
-    "times": [
-     "2019-01",
-     "2019-06",
-     "2019-12"
-    ],
-    "url": null,
-    "legendUrl": null
-   }
+   "map": null
   },
   {
    "id": 82,
@@ -4214,18 +4192,7 @@
      "8-1-2026"
     ]
    ],
-   "map": {
-    "layer": "P25B25_MAV",
-    "style": "P25",
-    "basemap": null,
-    "times": [
-     "2019-01",
-     "2019-06",
-     "2019-12"
-    ],
-    "url": null,
-    "legendUrl": null
-   }
+   "map": null
   },
   {
    "id": 83,
@@ -4316,18 +4283,7 @@
      "8-1-2026"
     ]
    ],
-   "map": {
-    "layer": "OZOB25_MAV",
-    "style": "OZO",
-    "basemap": null,
-    "times": [
-     "2019-01",
-     "2019-06",
-     "2019-12"
-    ],
-    "url": null,
-    "legendUrl": null
-   }
+   "map": null
   },
   {
    "id": 51,
@@ -8295,7 +8251,7 @@
    "surfaces": [
     80
    ],
-   "mapLayer": "NO2B25_MAV"
+   "mapLayer": null
   },
   {
    "page": "Monthly_PM10_25m",
@@ -8319,7 +8275,7 @@
    "surfaces": [
     81
    ],
-   "mapLayer": "P10B25_MAV"
+   "mapLayer": null
   },
   {
    "page": "Monthly_PM2.5_25m",
@@ -8343,7 +8299,7 @@
    "surfaces": [
     82
    ],
-   "mapLayer": "P25B25_MAV"
+   "mapLayer": null
   },
   {
    "page": "Monthly_O3_25m",
@@ -8367,7 +8323,7 @@
    "surfaces": [
     83
    ],
-   "mapLayer": "OZOB25_MAV"
+   "mapLayer": null
   },
   {
    "page": "Nitrogen_dioxide_roads",
