@@ -34,6 +34,7 @@ templates/dataset.html.j2   Template for the dataset pages
 scripts/
   build.py              Validate all sources, write data/catalogue.json and catalogue_pages/
   validate_metadata.py  Report errors and gaps in metadata.json and sources/
+  add_dataset.py        Add a UU or external dataset by answering a few questions
 css/                    tokens.css (colours, spacing…), base.css, app.css, dataset.css
 js/                     ES modules — main.js is the entry point; config.js holds endpoints
 ```
@@ -52,6 +53,22 @@ python -m http.server 8000
 
 To test against a local GeoServer, change `GEOSERVER_URL` in [js/config.js](js/config.js).
 
+## Adding a dataset (quick start)
+
+```bash
+pip install -r requirements.txt          # once
+python scripts/add_dataset.py uu --like 14   # UU dataset, starting from a copy of surface 14
+python scripts/add_dataset.py uu             # UU dataset from scratch
+python scripts/add_dataset.py external       # external dataset (into a file in sources/)
+python scripts/build.py                      # regenerate data/catalogue.json and catalogue_pages/
+```
+
+`add_dataset.py` asks a few questions, offering the existing categories, themes, regions and catalogue
+pages to choose from. It assigns the next Surface ID, writes a complete entry in the right place and
+checks it. Then it tells you what is still missing, such as a thumbnail. Check the result with
+`python -m http.server`, then commit the changed source file together with the generated files.
+The sections below describe the formats in detail, for editing by hand.
+
 ## Adding external datasets
 
 Put a JSON file per metadata source in `sources/`, in the format documented in
@@ -61,7 +78,8 @@ repository or in `scripts/`; the build only reads the resulting files.
 
 ## Adding or changing a UU dataset
 
-1. Edit `metadata.json` (one entry per surface; surfaces with the same `catalogue_page` form one dataset).
+1. Run `python scripts/add_dataset.py uu` or edit `metadata.json` directly (one entry per surface; surfaces
+   with the same `catalogue_page` form one dataset).
 2. Optional: add a display title to `content/dataset_titles.json` and methodology text to
    `content/methodology/<catalogue_page>.html` (or a shared `theme-<theme>.html`).
 3. Add a thumbnail to `catalogue_pages/images/thumbnails/<thumbnail>.png`.

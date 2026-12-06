@@ -31,7 +31,6 @@ export function createCatalogue(catalogue) {
   const filtersEl = document.getElementById("catalogue-filters");
   const primaryEl = document.getElementById("catalogue-filters-primary");
   const moreEl = document.getElementById("catalogue-filters-more");
-  const moreToggle = document.getElementById("catalogue-filters-toggle");
   const searchInput = document.getElementById("catalogue-search");
   const countEl = document.getElementById("catalogue-count");
   const emptyEl = document.getElementById("catalogue-empty");
@@ -76,18 +75,6 @@ export function createCatalogue(catalogue) {
     (filter.secondary ? moreEl : primaryEl).append(group);
   }
 
-  function setMoreOpen(open) {
-    moreEl.hidden = !open;
-    moreToggle.setAttribute("aria-expanded", String(open));
-    updateMoreLabel();
-  }
-  function updateMoreLabel() {
-    const activeSecondary = FILTERS.filter((f) => f.secondary).reduce((n, f) => n + active[f.key].size, 0);
-    const base = moreEl.hidden ? "More filters" : "Fewer filters";
-    moreToggle.textContent = activeSecondary ? `${base} (${activeSecondary})` : base;
-  }
-  moreToggle.addEventListener("click", () => setMoreOpen(moreEl.hidden));
-
   grid.append(...items.map((i) => i.card));
 
   function apply() {
@@ -103,7 +90,6 @@ export function createCatalogue(catalogue) {
     countEl.textContent = filtered ? `${shown} of ${items.length} datasets` : `${items.length} datasets`;
     emptyEl.hidden = shown > 0;
     clearButton.hidden = !filtered;
-    updateMoreLabel();
   }
 
   searchInput.addEventListener("input", debounce(apply, 120));

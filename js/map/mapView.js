@@ -32,13 +32,33 @@ export function createMapView({ catalogue, metadataDialog, onStateChange }) {
     }, 5000);
   }
 
+  // ----- Status bar -----
+  const statusDot = $("status-dot");
+  const statusState = $("status-state");
+  const statusLayer = $("status-layer");
+  const statusCoords = $("status-coords");
+  const statusZoom = $("status-zoom");
+  function setBusy(busy) {
+    spinner.hidden = !busy;
+    statusDot.classList.toggle("is-busy", busy);
+    statusState.textContent = busy ? "Loading tiles…" : "Ready";
+  }
+  const showZoom = () => {
+    statusZoom.textContent = `Zoom ${map.getZoom()}`;
+  };
+  showZoom();
+  map.on("zoomend", showZoom);
+  map.on("mousemove", (event) => {
+    const { lat, lng } = event.latlng;
+    statusCoords.textContent = `${lat.toFixed(4)}°, ${lng.toFixed(4)}°`;
+  });
+  map.on("mouseout", () => {
+    statusCoords.textContent = "–";
+  });
+
   const dataLayer = createDataLayer(map, {
-    onLoading: () => {
-      spinner.hidden = false;
-    },
-    onLoad: () => {
-      spinner.hidden = true;
-    },
+    onLoading: () => setBusy(true),
+    onLoad: () => setBusy(false),
     onTileErrors: () => toast("Some map tiles could not be loaded. The map server may be busy; try again shortly."),
   });
   enableFeatureInfo(map, () => dataLayer.active);
@@ -50,6 +70,7 @@ export function createMapView({ catalogue, metadataDialog, onStateChange }) {
     if (!surface) return;
     $("layer-card-title").textContent = surface.title;
     $("layer-card-time").textContent = formatTime(time);
+    statusLayer.textContent = [surface.region, surface.title, formatTime(time)].filter(Boolean).join(" › ");
   }
 
   // ----- Time control -----
