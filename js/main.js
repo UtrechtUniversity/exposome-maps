@@ -28,10 +28,28 @@ async function main() {
   const tabs = createTabs(document.querySelector(".site-nav"), {
     onChange(view, { changed }) {
       metadataDialog.close();
+      document.body.dataset.view = view; // status bar shows map readouts only on the map
       if (view === "map") mapView?.shown();
       else writeHash({ view });
-      if (changed && view !== "map") document.getElementById(`view-${view}`).scrollTop = 0;
+      if (changed && view !== "map") {
+        const panel = document.getElementById(`view-${view}`);
+        panel.scrollTop = 0;
+        panel.querySelectorAll(".workspace__scroll").forEach((el) => (el.scrollTop = 0));
+      }
     },
+  });
+  document.body.dataset.view = tabs.current;
+
+  // "/" focuses the search box of the current view, as in many desktop tools.
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey) return;
+    const target = event.target;
+    if (target.closest?.("input, textarea, select, [contenteditable]") || document.querySelector("dialog[open]")) return;
+    const input = document.querySelector(`[data-shortcut-search="${tabs.current}"]`);
+    if (!input || !input.offsetParent) return;
+    event.preventDefault();
+    input.focus();
+    input.select();
   });
 
   renderPlatforms(document.getElementById("platforms"));

@@ -16,7 +16,6 @@ export async function renderPlatforms(container) {
   }
 
   container.replaceChildren(
-    h("h1", { class: "page-title" }, "Data platforms"),
     h("p", { class: "page-intro" }, data.intro),
     h(
       "section",
