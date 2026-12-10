@@ -3106,8 +3106,8 @@
    "themeKey": "Air pollution",
    "page": "Annual_NO2_25m",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
-   "coverage": "2000 - 2023",
+   "period": "2000 - 2024",
+   "coverage": "2000 - 2024",
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
@@ -3131,7 +3131,7 @@
     ],
     [
      "Time period",
-     "2000 - 2023"
+     "2000 - 2024"
     ],
     [
      "Frequency",
@@ -3171,11 +3171,11 @@
     ],
     [
      "Metadata last updated",
-     "6-2-2026"
+     "10-12-2026"
     ],
     [
      "Dataset last revised",
-     "8-1-2026"
+     "10-12-2026"
     ]
    ],
    "map": {
@@ -3189,7 +3189,8 @@
      "2020",
      "2021",
      "2022",
-     "2023"
+     "2023",
+     "2024"
     ],
     "url": null,
     "legendUrl": null
@@ -3212,8 +3213,8 @@
    "themeKey": "Air pollution",
    "page": "Annual_PM10_25m",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
-   "coverage": "2000 - 2023",
+   "period": "2000 - 2024",
+   "coverage": "2000 - 2024",
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
@@ -3237,7 +3238,7 @@
     ],
     [
      "Time period",
-     "2000 - 2023"
+     "2000 - 2024"
     ],
     [
      "Frequency",
@@ -3277,11 +3278,11 @@
     ],
     [
      "Metadata last updated",
-     "6-2-2026"
+     "10-12-2026"
     ],
     [
      "Dataset last revised",
-     "8-1-2026"
+     "10-12-2026"
     ]
    ],
    "map": {
@@ -3295,7 +3296,8 @@
      "2020",
      "2021",
      "2022",
-     "2023"
+     "2023",
+     "2024"
     ],
     "url": null,
     "legendUrl": null
@@ -3318,8 +3320,8 @@
    "themeKey": "Air pollution",
    "page": "Annual_PM2.5_25m",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
-   "coverage": "2000 - 2023",
+   "period": "2000 - 2024",
+   "coverage": "2000 - 2024",
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
@@ -3343,7 +3345,7 @@
     ],
     [
      "Time period",
-     "2000 - 2023"
+     "2000 - 2024"
     ],
     [
      "Frequency",
@@ -3383,11 +3385,11 @@
     ],
     [
      "Metadata last updated",
-     "6-2-2026"
+     "10-12-2026"
     ],
     [
      "Dataset last revised",
-     "8-1-2026"
+     "10-12-2026"
     ]
    ],
    "map": {
@@ -3401,7 +3403,8 @@
      "2020",
      "2021",
      "2022",
-     "2023"
+     "2023",
+     "2024"
     ],
     "url": null,
     "legendUrl": null
@@ -3424,8 +3427,8 @@
    "themeKey": "Air pollution",
    "page": "Annual_O3_25m",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
-   "coverage": "2000 - 2023",
+   "period": "2000 - 2024",
+   "coverage": "2000 - 2024",
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
@@ -3449,7 +3452,7 @@
     ],
     [
      "Time period",
-     "2000 - 2023"
+     "2000 - 2024"
     ],
     [
      "Frequency",
@@ -3489,11 +3492,11 @@
     ],
     [
      "Metadata last updated",
-     "6-2-2026"
+     "10-12-2026"
     ],
     [
      "Dataset last revised",
-     "8-1-2026"
+     "10-12-2026"
     ]
    ],
    "map": {
@@ -3507,7 +3510,8 @@
      "2020",
      "2021",
      "2022",
-     "2023"
+     "2023",
+     "2024"
     ],
     "url": null,
     "legendUrl": null
@@ -8051,7 +8055,7 @@
    "category": "Physico-Chemical",
    "theme": "Air pollution",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
+   "period": "2000 - 2024",
    "spatialResolution": "25x25m",
    "extent": "Full EU",
    "summary": "",
@@ -8075,7 +8079,7 @@
    "category": "Physico-Chemical",
    "theme": "Air pollution",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
+   "period": "2000 - 2024",
    "spatialResolution": "25x25m",
    "extent": "Full EU",
    "summary": "",
@@ -8099,7 +8103,7 @@
    "category": "Physico-Chemical",
    "theme": "Air pollution",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
+   "period": "2000 - 2024",
    "spatialResolution": "25x25m",
    "extent": "Full EU",
    "summary": "",
@@ -8123,7 +8127,7 @@
    "category": "Physico-Chemical",
    "theme": "Air pollution",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
+   "period": "2000 - 2024",
    "spatialResolution": "25x25m",
    "extent": "Full EU",
    "summary": "",
