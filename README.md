@@ -35,6 +35,9 @@ scripts/
   build.py              Validate all sources, write data/catalogue.json and catalogue_pages/
   validate_metadata.py  Report errors and gaps in metadata.json and sources/
   add_dataset.py        Add a UU or external dataset by answering a few questions
+docs/                   Public documents, published on GitHub Pages (Settings → Pages → /docs):
+                        policy, request form, file naming convention, metadata XMLs, inventory
+  Exposome_maps_inventory/inventory.json   GENERATED from metadata.json — table of the UU datasets
 css/                    tokens.css (colours, spacing…), base.css, app.css, dataset.css
 js/                     ES modules — main.js is the entry point; config.js holds endpoints
 ```
@@ -92,7 +95,8 @@ repository or in `scripts/`; the build only reads the resulting files.
 
    The build stops on metadata errors. `python scripts/validate_metadata.py` lists all warnings
    (missing thumbnails, methodology, summaries, XML links, malformed date lists).
-5. Commit `metadata.json` together with the regenerated `data/catalogue.json` and `catalogue_pages/`.
+5. Commit `metadata.json` together with the regenerated `data/catalogue.json`, `catalogue_pages/`
+   and `docs/Exposome_maps_inventory/inventory.json`.
    CI fails if the generated files are out of date.
 
 ### Fields that drive the map
