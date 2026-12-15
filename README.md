@@ -19,13 +19,12 @@ This repository is the static website.
 ## Project structure
 
 ```
-index.html              App shell: Map, Catalogue and Data platforms views
+index.html              App shell: Map and Catalogue views
 info-page.html          Content of the "About" dialog
 metadata.json           SOURCE for UU datasets and surfaces (edit this)
 sources/                SOURCES for external datasets, one JSON file per source (see sources/README.md)
 data/
   catalogue.json        GENERATED from metadata.json + sources/ — read by the website
-  platforms.json        List of external data platforms (edit directly)
 catalogue_pages/        GENERATED dataset pages (+ images/thumbnails/)
 content/
   dataset_titles.json   Display titles for dataset pages (optional per dataset)

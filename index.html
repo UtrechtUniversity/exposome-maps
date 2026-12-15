@@ -54,10 +54,6 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         Catalogue
       </button>
-      <button type="button" role="tab" id="tab-platforms" data-view="platforms" aria-controls="view-platforms" aria-selected="false" tabindex="-1">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-        Data platforms
-      </button>
     </nav>
     <div class="header-actions">
       <button type="button" class="btn btn--header theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark mode">
@@ -173,20 +169,6 @@
           <div class="workspace__scroll">
             <ul class="card-grid" id="catalogue-grid"></ul>
             <p class="empty-state" id="catalogue-empty" hidden>No datasets match your search. Try fewer filters.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ DATA PLATFORMS VIEW ============ -->
-    <section class="view view--platforms" id="view-platforms" role="tabpanel" aria-labelledby="tab-platforms" hidden>
-      <div class="workspace">
-        <div class="workspace__main">
-          <div class="toolbar">
-            <h1 class="toolbar__title">Data platforms</h1>
-          </div>
-          <div class="workspace__scroll">
-            <div class="platforms" id="platforms"></div>
           </div>
         </div>
       </div>

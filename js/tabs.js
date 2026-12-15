@@ -1,4 +1,4 @@
-// Accessible tabs for the top-level views (Map / Catalogue / Data platforms).
+// Accessible tabs for the top-level views (Map / Catalogue).
 
 export function createTabs(tablist, { onChange }) {
   const tabs = [...tablist.querySelectorAll('[role="tab"]')];

@@ -4,13 +4,10 @@ import { createCatalogue } from "./catalogue.js";
 import { createMetadataDialog, setupInfoDialog } from "./dialogs.js";
 import { loadCatalogue } from "./data.js";
 import { createMapView } from "./map/mapView.js";
-import { renderPlatforms } from "./platforms.js";
 import { createTabs } from "./tabs.js";
 import { readHash, writeHash } from "./urlState.js";
 
-const VIEWS = ["map", "catalogue", "platforms"];
-// Old links keep working: the "Open data" tab is now "Data platforms".
-const VIEW_ALIASES = { "open-data": "platforms" };
+const VIEWS = ["map", "catalogue"];
 
 function showBanner(message) {
   const banner = document.getElementById("app-banner");
@@ -52,8 +49,6 @@ async function main() {
     input.select();
   });
 
-  renderPlatforms(document.getElementById("platforms"));
-
   let catalogue;
   try {
     catalogue = await loadCatalogue();
@@ -75,8 +70,7 @@ async function main() {
 
   function applyHash() {
     const params = readHash();
-    const requested = VIEW_ALIASES[params.view] ?? params.view;
-    const view = VIEWS.includes(requested) ? requested : "map";
+    const view = VIEWS.includes(params.view) ? params.view : "map";
     tabs.select(view); // show the map first so Leaflet has a size before moving it
     if (view === "map") {
       if (params.z && params.ll) mapView.setView(params.z, params.ll);
