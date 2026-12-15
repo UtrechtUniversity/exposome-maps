@@ -29,7 +29,7 @@ TEMPLATES_DIR = ROOT / "templates"
 SITE = {
     "name": "Exposome Maps",
     "request_form": REQUEST_FORM_URL,
-    "policy": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_Access_and_Publication_Policy/",
+    "policy": "https://utrechtuniversity.github.io/exposome-maps/Data_Access_and_Publication_Policy/",
     "contact": "expanse@uu.nl",
 }
 

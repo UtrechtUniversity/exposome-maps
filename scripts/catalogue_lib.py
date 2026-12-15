@@ -33,7 +33,7 @@ SOURCES_DIR = ROOT / "sources"
 SOURCE_SCHEMA_FILE = SOURCES_DIR / "source.schema.json"
 
 # How UU datasets are obtained.
-REQUEST_FORM_URL = "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/"
+REQUEST_FORM_URL = "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/"
 UU_SOURCE_ID = "uu"
 UU_ACCESS = {
     "type": "request",
