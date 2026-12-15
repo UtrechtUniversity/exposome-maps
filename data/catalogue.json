@@ -6,7 +6,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -22,7 +22,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Median_NDVI_within_300m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Median_NDVI_within_300m.xml",
    "details": [
     [
      "Category",
@@ -106,7 +106,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -122,7 +122,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Median_NDVI_within_500m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Median_NDVI_within_500m.xml",
    "details": [
     [
      "Category",
@@ -206,7 +206,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -222,7 +222,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Median_NDVI_within_1km.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Median_NDVI_within_1km.xml",
    "details": [
     [
      "Category",
@@ -306,7 +306,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -322,7 +322,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Standard_deviation_NDVI_within_300m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Standard_deviation_NDVI_within_300m.xml",
    "details": [
     [
      "Category",
@@ -406,7 +406,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -422,7 +422,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Standard_deviation_NDVI_within_500m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Standard_deviation_NDVI_within_500m.xml",
    "details": [
     [
      "Category",
@@ -506,7 +506,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -522,7 +522,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Standard_deviation_NDVI_within_1km.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Standard_deviation_NDVI_within_1km.xml",
    "details": [
     [
      "Category",
@@ -606,7 +606,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -622,7 +622,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Mean_NDVI_within_300m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Mean_NDVI_within_300m.xml",
    "details": [
     [
      "Category",
@@ -706,7 +706,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -722,7 +722,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Mean_NDVI_within_500m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Mean_NDVI_within_500m.xml",
    "details": [
     [
      "Category",
@@ -806,7 +806,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -822,7 +822,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Mean_NDVI_within_1km.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Mean_NDVI_within_1km.xml",
    "details": [
     [
      "Category",
@@ -906,7 +906,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -922,7 +922,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Median_MSAVI_within_300m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Median_MSAVI_within_300m.xml",
    "details": [
     [
      "Category",
@@ -1006,7 +1006,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1022,7 +1022,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Median_MSAVI_within_500m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Median_MSAVI_within_500m.xml",
    "details": [
     [
      "Category",
@@ -1106,7 +1106,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1122,7 +1122,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Median_MSAVI_within_1km.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Median_MSAVI_within_1km.xml",
    "details": [
     [
      "Category",
@@ -1206,7 +1206,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1222,7 +1222,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Standard_deviation_MSAVI_within_300m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Standard_deviation_MSAVI_within_300m.xml",
    "details": [
     [
      "Category",
@@ -1306,7 +1306,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1322,7 +1322,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Standard_deviation_MSAVI_within_500m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Standard_deviation_MSAVI_within_500m.xml",
    "details": [
     [
      "Category",
@@ -1406,7 +1406,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1422,7 +1422,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Standard_deviation_MSAVI_within_1km.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Standard_deviation_MSAVI_within_1km.xml",
    "details": [
     [
      "Category",
@@ -1506,7 +1506,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1522,7 +1522,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Mean_MSAVI_within_300m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Mean_MSAVI_within_300m.xml",
    "details": [
     [
      "Category",
@@ -1606,7 +1606,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1622,7 +1622,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Mean_MSAVI_within_500m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Mean_MSAVI_within_500m.xml",
    "details": [
     [
      "Category",
@@ -1706,7 +1706,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1722,7 +1722,7 @@
    "spatialResolution": "250x250m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Mean_MSAVI_within_1km.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Mean_MSAVI_within_1km.xml",
    "details": [
     [
      "Category",
@@ -1806,7 +1806,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1822,7 +1822,7 @@
    "spatialResolution": "100x100m",
    "unit": "m",
    "noData": 65535.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Distance_to_nearest_green_space_using_CORINE.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Distance_to_nearest_green_space_using_CORINE.xml",
    "details": [
     [
      "Category",
@@ -1905,7 +1905,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -1921,7 +1921,7 @@
    "spatialResolution": "0.25/1 ha",
    "unit": "m",
    "noData": 65535.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Distance_to_nearest_green_space_using_URBAN_ATLAS.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Distance_to_nearest_green_space_using_URBAN_ATLAS.xml",
    "details": [
     [
      "Category",
@@ -2003,7 +2003,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2019,7 +2019,7 @@
    "spatialResolution": "100x100m",
    "unit": "RAD",
    "noData": 255.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Light_at_night_300m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Light_at_night_300m_buffer.xml",
    "details": [
     [
      "Category",
@@ -2107,7 +2107,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2123,7 +2123,7 @@
    "spatialResolution": "100x100m",
    "unit": "RAD",
    "noData": 255.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Light_at_night_500m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Light_at_night_500m_buffer.xml",
    "details": [
     [
      "Category",
@@ -2211,7 +2211,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2227,7 +2227,7 @@
    "spatialResolution": "100x100m",
    "unit": "RAD",
    "noData": 255.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Light_at_night_1000m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Light_at_night_1000m_buffer.xml",
    "details": [
     [
      "Category",
@@ -2315,7 +2315,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2331,7 +2331,7 @@
    "spatialResolution": "100x100m",
    "unit": "%",
    "noData": 255.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Imperviousness_300m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Imperviousness_300m_buffer.xml",
    "details": [
     [
      "Category",
@@ -2415,7 +2415,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2431,7 +2431,7 @@
    "spatialResolution": "100x100m",
    "unit": "%",
    "noData": 255.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Imperviousness_500m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Imperviousness_500m_buffer.xml",
    "details": [
     [
      "Category",
@@ -2515,7 +2515,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2531,7 +2531,7 @@
    "spatialResolution": "100x100m",
    "unit": "%",
    "noData": 255.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Imperviousness_1000m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Imperviousness_1000m_buffer.xml",
    "details": [
     [
      "Category",
@@ -2615,7 +2615,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2631,7 +2631,7 @@
    "spatialResolution": "100x100m",
    "unit": "m",
    "noData": 32767.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Distance_to_nearest_blue_space.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Distance_to_nearest_blue_space.xml",
    "details": [
     [
      "Category",
@@ -2711,7 +2711,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2727,7 +2727,7 @@
    "spatialResolution": "100x100m",
    "unit": "m",
    "noData": 65535.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Distance_to_nearest_inland_freshwater.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Distance_to_nearest_inland_freshwater.xml",
    "details": [
     [
      "Category",
@@ -2807,7 +2807,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2823,7 +2823,7 @@
    "spatialResolution": "100x100m",
    "unit": "",
    "noData": 9999.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Walkability_300m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Walkability_300m_buffer.xml",
    "details": [
     [
      "Category",
@@ -2903,7 +2903,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -2919,7 +2919,7 @@
    "spatialResolution": "100x100m",
    "unit": "",
    "noData": 9999.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Walkability_500m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Walkability_500m_buffer.xml",
    "details": [
     [
      "Category",
@@ -2999,7 +2999,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3015,7 +3015,7 @@
    "spatialResolution": "100x100m",
    "unit": "",
    "noData": 9999.0,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Walkability_1000m_buffer.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Walkability_1000m_buffer.xml",
    "details": [
     [
      "Category",
@@ -3095,7 +3095,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3106,12 +3106,12 @@
    "themeKey": "Air pollution",
    "page": "Annual_NO2_25m",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
-   "coverage": "2000 - 2023",
+   "period": "2000 - 2024",
+   "coverage": "2000 - 2024",
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Annual_NO2_25m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Annual_NO2_25m.xml",
    "details": [
     [
      "Category",
@@ -3131,7 +3131,7 @@
     ],
     [
      "Time period",
-     "2000 - 2023"
+     "2000 - 2024"
     ],
     [
      "Frequency",
@@ -3171,11 +3171,11 @@
     ],
     [
      "Metadata last updated",
-     "6-2-2026"
+     "10-12-2026"
     ],
     [
      "Dataset last revised",
-     "8-1-2026"
+     "10-12-2026"
     ]
    ],
    "map": {
@@ -3189,7 +3189,8 @@
      "2020",
      "2021",
      "2022",
-     "2023"
+     "2023",
+     "2024"
     ],
     "url": null,
     "legendUrl": null
@@ -3201,7 +3202,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3212,12 +3213,12 @@
    "themeKey": "Air pollution",
    "page": "Annual_PM10_25m",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
-   "coverage": "2000 - 2023",
+   "period": "2000 - 2024",
+   "coverage": "2000 - 2024",
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Annual_PM10_25m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Annual_PM10_25m.xml",
    "details": [
     [
      "Category",
@@ -3237,7 +3238,7 @@
     ],
     [
      "Time period",
-     "2000 - 2023"
+     "2000 - 2024"
     ],
     [
      "Frequency",
@@ -3277,11 +3278,11 @@
     ],
     [
      "Metadata last updated",
-     "6-2-2026"
+     "10-12-2026"
     ],
     [
      "Dataset last revised",
-     "8-1-2026"
+     "10-12-2026"
     ]
    ],
    "map": {
@@ -3295,7 +3296,8 @@
      "2020",
      "2021",
      "2022",
-     "2023"
+     "2023",
+     "2024"
     ],
     "url": null,
     "legendUrl": null
@@ -3307,7 +3309,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3318,12 +3320,12 @@
    "themeKey": "Air pollution",
    "page": "Annual_PM2.5_25m",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
-   "coverage": "2000 - 2023",
+   "period": "2000 - 2024",
+   "coverage": "2000 - 2024",
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Annual_PM25_25m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Annual_PM25_25m.xml",
    "details": [
     [
      "Category",
@@ -3343,7 +3345,7 @@
     ],
     [
      "Time period",
-     "2000 - 2023"
+     "2000 - 2024"
     ],
     [
      "Frequency",
@@ -3383,11 +3385,11 @@
     ],
     [
      "Metadata last updated",
-     "6-2-2026"
+     "10-12-2026"
     ],
     [
      "Dataset last revised",
-     "8-1-2026"
+     "10-12-2026"
     ]
    ],
    "map": {
@@ -3401,7 +3403,8 @@
      "2020",
      "2021",
      "2022",
-     "2023"
+     "2023",
+     "2024"
     ],
     "url": null,
     "legendUrl": null
@@ -3413,7 +3416,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3424,12 +3427,12 @@
    "themeKey": "Air pollution",
    "page": "Annual_O3_25m",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
-   "coverage": "2000 - 2023",
+   "period": "2000 - 2024",
+   "coverage": "2000 - 2024",
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Annual_O3_25m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Annual_O3_25m.xml",
    "details": [
     [
      "Category",
@@ -3449,7 +3452,7 @@
     ],
     [
      "Time period",
-     "2000 - 2023"
+     "2000 - 2024"
     ],
     [
      "Frequency",
@@ -3489,11 +3492,11 @@
     ],
     [
      "Metadata last updated",
-     "6-2-2026"
+     "10-12-2026"
     ],
     [
      "Dataset last revised",
-     "8-1-2026"
+     "10-12-2026"
     ]
    ],
    "map": {
@@ -3507,7 +3510,8 @@
      "2020",
      "2021",
      "2022",
-     "2023"
+     "2023",
+     "2024"
     ],
     "url": null,
     "legendUrl": null
@@ -3519,7 +3523,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3535,7 +3539,7 @@
    "spatialResolution": "100x100m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_NO2_100m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_NO2_100m.xml",
    "details": [
     [
      "Category",
@@ -3621,7 +3625,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3637,7 +3641,7 @@
    "spatialResolution": "100x100m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_PM10_100m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_PM10_100m.xml",
    "details": [
     [
      "Category",
@@ -3723,7 +3727,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3739,7 +3743,7 @@
    "spatialResolution": "100x100m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_PM25_100m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_PM25_100m.xml",
    "details": [
     [
      "Category",
@@ -3825,7 +3829,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3841,7 +3845,7 @@
    "spatialResolution": "100x100m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_O3_100m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_O3_100m.xml",
    "details": [
     [
      "Category",
@@ -3927,7 +3931,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -3943,7 +3947,7 @@
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_NO2_25m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_NO2_25m.xml",
    "details": [
     [
      "Category",
@@ -4018,7 +4022,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -4034,7 +4038,7 @@
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_PM10_25m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_PM10_25m.xml",
    "details": [
     [
      "Category",
@@ -4109,7 +4113,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -4125,7 +4129,7 @@
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_PM25_25m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_PM25_25m.xml",
    "details": [
     [
      "Category",
@@ -4200,7 +4204,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -4216,7 +4220,7 @@
    "spatialResolution": "25x25m",
    "unit": "µg/m³",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_O3_25m.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_O3_25m.xml",
    "details": [
     [
      "Category",
@@ -4291,7 +4295,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -4370,7 +4374,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -4449,7 +4453,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -4528,7 +4532,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -4615,7 +4619,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -4702,7 +4706,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -4789,7 +4793,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -4876,7 +4880,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -4963,7 +4967,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5050,7 +5054,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5137,7 +5141,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5224,7 +5228,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5311,7 +5315,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5398,7 +5402,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5485,7 +5489,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5572,7 +5576,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5659,7 +5663,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5746,7 +5750,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5833,7 +5837,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -5920,7 +5924,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -5936,7 +5940,7 @@
    "spatialResolution": "1x1km",
    "unit": "°C",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Yearly_average_temperature.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Yearly_average_temperature.xml",
    "details": [
     [
      "Category",
@@ -6041,7 +6045,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6057,7 +6061,7 @@
    "spatialResolution": "1x1km",
    "unit": "°C",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_average_temperature.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_average_temperature.xml",
    "details": [
     [
      "Category",
@@ -6155,7 +6159,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6171,7 +6175,7 @@
    "spatialResolution": "1x1km",
    "unit": "°C",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_minimum_temperature.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_minimum_temperature.xml",
    "details": [
     [
      "Category",
@@ -6262,7 +6266,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6278,7 +6282,7 @@
    "spatialResolution": "1x1km",
    "unit": "°C",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Monthly_maximum_temperature.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Monthly_maximum_temperature.xml",
    "details": [
     [
      "Category",
@@ -6369,7 +6373,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6385,7 +6389,7 @@
    "spatialResolution": "1x1km",
    "unit": "°C",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Daily_average_temperature.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Daily_average_temperature.xml",
    "details": [
     [
      "Category",
@@ -6499,7 +6503,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6515,7 +6519,7 @@
    "spatialResolution": "1x1km",
    "unit": "°C",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Daily_minimum_temperature.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Daily_minimum_temperature.xml",
    "details": [
     [
      "Category",
@@ -6629,7 +6633,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6645,7 +6649,7 @@
    "spatialResolution": "1x1km",
    "unit": "°C",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Daily_maximum_temperature.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Daily_maximum_temperature.xml",
    "details": [
     [
      "Category",
@@ -6759,7 +6763,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6775,7 +6779,7 @@
    "spatialResolution": "100x100m",
    "unit": "",
    "noData": -3.4e+38,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Urban_Rural_indicator.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Urban_Rural_indicator.xml",
    "details": [
     [
      "Category",
@@ -6855,7 +6859,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6871,7 +6875,7 @@
    "spatialResolution": "27x27km",
    "unit": "J/m²",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Daily_mean_of_downward_UV_radiation_at_the_surface.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Daily_mean_of_downward_UV_radiation_at_the_surface.xml",
    "details": [
     [
      "Category",
@@ -6942,7 +6946,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -6958,7 +6962,7 @@
    "spatialResolution": "27x27km",
    "unit": "J/m²",
    "noData": null,
-   "metadataUrl": "https://utrechtuniversity.github.io/Exposome-Map-Documents/metadata_XMLs/metadata_Daily_max_of_downward_UV_radiation_at_the_surface.xml",
+   "metadataUrl": "https://utrechtuniversity.github.io/exposome-maps/metadata_XMLs/metadata_Daily_max_of_downward_UV_radiation_at_the_surface.xml",
    "details": [
     [
      "Category",
@@ -7029,7 +7033,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -7100,7 +7104,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -7183,7 +7187,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7274,7 +7278,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7365,7 +7369,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7714,7 +7718,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7740,7 +7744,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7766,7 +7770,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7792,7 +7796,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7818,7 +7822,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7844,7 +7848,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7870,7 +7874,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7894,7 +7898,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7918,7 +7922,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7944,7 +7948,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7970,7 +7974,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -7994,7 +7998,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8018,7 +8022,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8044,14 +8048,14 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
    "category": "Physico-Chemical",
    "theme": "Air pollution",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
+   "period": "2000 - 2024",
    "spatialResolution": "25x25m",
    "extent": "Full EU",
    "summary": "",
@@ -8068,14 +8072,14 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
    "category": "Physico-Chemical",
    "theme": "Air pollution",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
+   "period": "2000 - 2024",
    "spatialResolution": "25x25m",
    "extent": "Full EU",
    "summary": "",
@@ -8092,14 +8096,14 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
    "category": "Physico-Chemical",
    "theme": "Air pollution",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
+   "period": "2000 - 2024",
    "spatialResolution": "25x25m",
    "extent": "Full EU",
    "summary": "",
@@ -8116,14 +8120,14 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
    "category": "Physico-Chemical",
    "theme": "Air pollution",
    "temporalResolution": "Annual",
-   "period": "2000 - 2023",
+   "period": "2000 - 2024",
    "spatialResolution": "25x25m",
    "extent": "Full EU",
    "summary": "",
@@ -8140,7 +8144,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8164,7 +8168,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8188,7 +8192,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8212,7 +8216,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8236,7 +8240,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8260,7 +8264,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8284,7 +8288,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8308,7 +8312,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8332,7 +8336,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8356,7 +8360,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8380,7 +8384,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8404,7 +8408,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8428,7 +8432,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8452,7 +8456,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8476,7 +8480,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8500,7 +8504,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8524,7 +8528,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8548,7 +8552,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8572,7 +8576,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8596,7 +8600,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8620,7 +8624,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8644,7 +8648,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8668,7 +8672,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8692,7 +8696,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8716,7 +8720,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8740,7 +8744,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8764,7 +8768,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -8788,7 +8792,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8812,7 +8816,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8836,7 +8840,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8860,7 +8864,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8884,7 +8888,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8908,7 +8912,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8932,7 +8936,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8956,7 +8960,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -8980,7 +8984,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -9004,7 +9008,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -9028,7 +9032,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -9052,7 +9056,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Netherlands",
@@ -9076,7 +9080,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -9100,7 +9104,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
@@ -9124,7 +9128,7 @@
    "access": {
     "type": "request",
     "provider": "Utrecht University (IRAS)",
-    "url": "https://utrechtuniversity.github.io/Exposome-Map-Documents/Data_request_form/",
+    "url": "https://utrechtuniversity.github.io/exposome-maps/Data_request_form/",
     "license": ""
    },
    "region": "Europe",
