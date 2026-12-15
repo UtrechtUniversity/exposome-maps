@@ -5,6 +5,8 @@ Usage:  python scripts/build.py [--check]
   1. validates metadata.json (stops on errors)
   2. writes data/catalogue.json   (what the map and catalogue views read)
   3. writes catalogue_pages/<catalogue_page>.html for every dataset
+  4. writes docs/Exposome_maps_inventory/inventory.json (the UU inventory page
+     on GitHub Pages, which serves only docs/ and so cannot read metadata.json)
 
 --check   build in memory and exit 1 if any output file is out of date
           (used in CI to catch "forgot to run the build").
@@ -19,12 +21,21 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
 from catalogue_lib import (
-    PAGES_DIR, REQUEST_FORM_URL, ROOT, build_catalogue, load_raw, load_sources,
+    PAGES_DIR, REQUEST_FORM_URL, ROOT, build_catalogue, clean, load_raw, load_sources,
     methodology_file, validate, validate_sources,
 )
 
 CATALOGUE_JSON = ROOT / "data" / "catalogue.json"
+INVENTORY_JSON = ROOT / "docs" / "Exposome_maps_inventory" / "inventory.json"
 TEMPLATES_DIR = ROOT / "templates"
+
+# metadata.json fields shown on the inventory page, in column order.
+INVENTORY_FIELDS = [
+    "Surface ID", "Title", "Category", "Theme", "Summary", "Spatial_representation_type",
+    "File type", "start_time", "end_time", "Time period", "Temporal resolution", "Frequency",
+    "Spatial resolution", "Extent", "Owner", "Unit", "CRS", "available", "No-data value",
+    "Comments", "References",
+]
 
 SITE = {
     "name": "Exposome Maps",
@@ -63,6 +74,15 @@ def render_pages(catalogue: dict, raw: list[dict]) -> dict:
     return outputs
 
 
+def build_inventory(raw: list[dict]) -> dict:
+    """The UU surfaces as table rows for docs/Exposome_maps_inventory/, by Surface ID."""
+    rows = [
+        {name: clean(item.get(name)) for name in INVENTORY_FIELDS}
+        for item in sorted(raw, key=lambda item: item["Surface ID"])
+    ]
+    return {"columns": INVENTORY_FIELDS, "rows": rows}
+
+
 def main() -> int:
     check = "--check" in sys.argv
     raw = load_raw()
@@ -77,7 +97,10 @@ def main() -> int:
         return 1
 
     catalogue = build_catalogue(raw, sources)
-    outputs = {CATALOGUE_JSON: json.dumps(catalogue, ensure_ascii=False, indent=1) + "\n"}
+    outputs = {
+        CATALOGUE_JSON: json.dumps(catalogue, ensure_ascii=False, indent=1) + "\n",
+        INVENTORY_JSON: json.dumps(build_inventory(raw), ensure_ascii=False, indent=1) + "\n",
+    }
     outputs.update(render_pages(catalogue, raw))
 
     stale = []
